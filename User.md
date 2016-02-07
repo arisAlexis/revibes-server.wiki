@@ -12,7 +12,7 @@ Integer registrationDate
 
 String facebookId
 
-List<Rating> ratings
+Rating[] ratings
 
 Map<String,Object> preferences
 
@@ -22,7 +22,7 @@ Boolean online
 
 String address
 
-List<Map> notifications;
+Map[] notifications;
 
 Map password { hash,salt }
 
@@ -34,11 +34,11 @@ Integer birthdate (epoch days)
 
 String description
 
-List<String> tags
+String[] tags
 
 String mainImage="http://"+ Globals.S3_BUCKET+".s3.amazonaws.com/"+Globals.S3_FOLDER+"/user.png"; //default
 
-List<String> images
+String[] images
 
 Integer vibes=0
 

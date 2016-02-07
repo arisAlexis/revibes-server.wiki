@@ -6,7 +6,7 @@ The {} notation indicates that the parameter is passed in the URL otherwise it m
 
 Some endpoints are restricted and some are not. For example viewing an activity is not restricted but viweing a user's profile is.
 
-If you pass  a request to a restricted endpoint you will get a *401* unauthorized error.
+If you pass  a request to a restricted endpoint you will get a **401** unauthorized error.
 
 hitting the endpoint with /me works instead of providing the userId
 

@@ -1,4 +1,4 @@
-Chat Entity
+### Chat Entity
 
 String ReferenceId if it refers to some activity or event
 
@@ -12,7 +12,7 @@ Long timestamp last message
 
 String[] participants userId's
 
-Message Entity
+### Message Entity
 
 String chatId
 

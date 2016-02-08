@@ -1,10 +1,12 @@
+Actions represent as the word says an action in the system. It can be used for the user's notifications or the streams.
+
 UPDATE_PROFILE
 
 ACCEPT_FRIENDSHIP
 
 REJECT_FRIENDSHIP
 
-BECOME_FRIENDS="BECOME_FRIENDS
+BECOME_FRIENDS
 
 SEND_FRIEND_REQUEST
 

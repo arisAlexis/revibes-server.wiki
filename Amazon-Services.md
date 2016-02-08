@@ -1,0 +1,2 @@
+The system uses Amazon S3 as a storage service and Amazon SES for sending emails. These are currently not working because they charge money. Alternative implementations could be done utilizing for example **Mongo's GridFS**.  
+For email an alternative provider such as Mailchimp or Sendgrid could be used.

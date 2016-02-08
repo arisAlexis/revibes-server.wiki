@@ -20,6 +20,6 @@ String[] tags
 
 String language auto detected international "en" default
 
-String categoryId optional
+String category optional
 
 Double lat/lon

@@ -1,5 +1,7 @@
 This is a request for a new event, participation in an event, self-deletion or an event change. 
 
+**Extends Request**
+
 Long date (of the proposed event)
 
 Double lat

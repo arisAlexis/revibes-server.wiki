@@ -1,13 +1,13 @@
-String OPEN="Open";
+Open
 
-String COMPLETED="Completed";
+Completed
 
-String CANCELLED="Cancelled";
+Cancelled
 
-String PENDING="Pending";
+Pending
 
-String REJECTED="Rejected";
+Rejected
 
-String ACCEPTED ="Accepted";
+Accepted
 
-String MODIFIED="Modified";
+Modified

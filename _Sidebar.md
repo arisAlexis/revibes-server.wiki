@@ -1,13 +1,5 @@
-[[Home]]  
-[[REST Endpoints]]  
-* [[Users Endpoint]]
-* [[Activities Endpoint]]
-* [[Search Endpoint]]
-* [[Streams Endpoint]]
-* [[Storage Endpoint]]
-* [[Approval Endpoint]]
-* [[Messaging Endpoint]]  
-
+[[Home]] 
+ 
 System   
 
 * [[Java code]]
@@ -17,6 +9,15 @@ System
 * [[Message Brokers]]
 * [[Tests]]
 * [[Deployment]]  
+
+[[REST Endpoints]]  
+* [[Users Endpoint]]
+* [[Activities Endpoint]]
+* [[Search Endpoint]]
+* [[Streams Endpoint]]
+* [[Storage Endpoint]]
+* [[Approval Endpoint]]
+* [[Messaging Endpoint]]  
 
 Entities  
 

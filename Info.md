@@ -1,16 +1,20 @@
-Info (generic structure for describing actions (streams/notifications whatever) that happened in the system
+Info (generic structure for describing actions (streams/notifications whatever) that happened in the system.  
+It can describe something like:  
 
-String origin Retweet/Stream/Like/Comment/Geolocation
+John and 54 others will participate in event X or  
+Activity X was deleted by User A
 
-String[] sourceCanonicalNames (usually the username)
+String origin Retweet/Stream/Like/Comment/Geolocation (why do we see this)
 
-String[] sourceIds
+String[] sourceCanonicalNames (who initiated the action, usually the username)
+
+String[] sourceIds (initiator id's)
 
 String[] targetCanonicalNames (title of the activity or username)
 
 String[] targetIds
 
-List<String> sourceImages
+String[] sourceImages
 
 String[] targetImages
 
@@ -20,7 +24,7 @@ String[] referenceIds
 
 String[] referenceImages
 
-String sourceType
+String sourceType (usually User)
 
 String targetType (User/Activity)
 

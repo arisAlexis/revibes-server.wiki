@@ -1,3 +1,5 @@
+The messaging sub-system is implemented using a super fast rid's in OrientDB and can be scalable. Chats and messages can be paginated and they can refer to specific events or activities (thus the referenceId).
+
 ### Chat Entity
 
 String ReferenceId if it refers to some activity or event

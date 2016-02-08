@@ -1,4 +1,4 @@
-(one to many relationship with Activity)
+Activities can have events with a specific time and place and holds information about the participants.It holds a one-to-many relationship with Activity.
 
 String status (OPEN,COMPLETED, CANCELED,ACCEPTED,REJECTED)
 

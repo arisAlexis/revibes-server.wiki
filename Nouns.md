@@ -1,17 +1,17 @@
-public static String FRIENDSHIP="FRIENDSHIP";
+Friendship
 
-public static String ACTIVITY="Activity";
+Activity
 
-public static String USER="User";
+User
 
-public static String STREAM="Stream";
+Stream
 
-public static String EVENT="Event";
+Event
 
-public static String RATING="Rating";
+Rating
 
-public static String NOTIFICATION="Notification";
+Notification
 
-public static String TAG="Tag";
+Tag
 
-public static String MEDIA="Media";
+Media

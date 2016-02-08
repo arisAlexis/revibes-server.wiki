@@ -19,6 +19,7 @@ Users can create activities and events and also make requests for them. A possib
 An event can also have more participants. The creator of the activity is in charge of who can participate. Users that want to participate in an event can send a participation request. When an event needs to change location or time then participants can vote for a change and the majority wins (although you can mark an event as a dictatorship and only the creator can decide for a change! :)
 
 Each user's stream is created from his friend's stream and also the tags he has selected for his profile and lastly from his location. Friends can revibe (similar to retweet) the events or activities they find interesting.
+Similarly to other social networks, users can like and comment on activities and events.
 
 After an event takes place, participants can give ratings and share the good vibes (currently only text and +1). Also fotos of the event can be uploaded and the event can be marked as completed.
 

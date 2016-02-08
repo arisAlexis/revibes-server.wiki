@@ -8,7 +8,7 @@
 * [[Approval Endpoint]]
 * [[Messaging Endpoint]]  
 
-[[System]]  
+System   
 
 * [[Java code]]
 * [[Orient-DB]]

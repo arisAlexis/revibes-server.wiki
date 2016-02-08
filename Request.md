@@ -1,3 +1,5 @@
+Base class for a request. Implementations are FriendRequest and EventRequest.
+
 User requester
 
 String status

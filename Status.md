@@ -1,3 +1,5 @@
+Generic entity that can be used with requets,events and activities.
+
 Open
 
 Completed
